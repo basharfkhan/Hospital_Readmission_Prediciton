@@ -1,4 +1,4 @@
-# 🏥 Patient Readmission Prediction
+# 🏥 Hospital Readmission Prediction
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/basharfkhan/Hospital_Readmission_Prediciton/blob/main/Hospital_Readmission.ipynb)
 
