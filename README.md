@@ -50,6 +50,10 @@ We use the **UCI Diabetic Readmission Dataset** to explore factors influencing r
 - Identified key predictors of patient readmission.  
 - Insights can inform hospital practices to reduce costly readmissions.
 
+![Model Evaluation](model-eval.png)
+
+![Feature Importance of XGBoost](feature-importance-xgb.png)
+
 ---
 
 ## 🚀 Usage
